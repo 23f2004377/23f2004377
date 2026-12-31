@@ -2,7 +2,7 @@
 
 ### What I work with
 
-- **Web:** TypeScript, React, Next.js, HTML & CSS
+- **Web:** TypeScript, React, Next.js, Svelte, GSAP, HTML & CSS
 - **Backend & data:** Python, FastAPI, PostgreSQL, REST APIs
 - **Machine learning:** scikit-learn, image preprocessing, data processing
 - **Design & testing:** Figma, Git, Playwright, pytest

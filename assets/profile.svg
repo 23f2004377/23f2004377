@@ -25,7 +25,7 @@
   <text x="514" y="177">Applied machine learning</text>
 </g>
 <g class="mono" font-size="11.5" fill="#747675">
-  <text x="514" y="95">React / TypeScript / Figma</text>
+  <text x="514" y="95">React / Svelte / GSAP / TypeScript / Figma</text>
   <text x="514" y="145">Python / FastAPI / PostgreSQL</text>
   <text x="514" y="195">Image preprocessing / data processing / classification</text>
 </g>
