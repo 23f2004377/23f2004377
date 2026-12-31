@@ -4,7 +4,7 @@
 
 - **Web:** TypeScript, React, Next.js, HTML & CSS
 - **Backend & data:** Python, FastAPI, PostgreSQL, REST APIs
-- **Machine learning:** scikit-learn, NLP, data processing
+- **Machine learning:** scikit-learn, image preprocessing, data processing
 - **Design & testing:** Figma, Git, Playwright, pytest
 
 ### Elsewhere
