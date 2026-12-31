@@ -1,10 +1,12 @@
-[![Arshiya Sheoran — Product engineering and automation, IIT Madras, Data &amp; Automation Intern at CODE](assets/profile.svg)](https://edust.dev)
+[![Arshiya Sheoran | Software systems & applied ML](assets/profile.svg)](https://edust.dev)
+
+> Data & Automation Intern @ **CODE, IIT Madras**
 
 ### What I work with
 
-- **Web:** TypeScript, React, Next.js, Svelte, GSAP, HTML & CSS
-- **Backend & data:** Python, FastAPI, PostgreSQL, REST APIs
+- **Systems & data:** Python, FastAPI, PostgreSQL, REST APIs
 - **Machine learning:** scikit-learn, image preprocessing, data processing
+- **Web:** TypeScript, React, Next.js, Svelte, GSAP, HTML & CSS
 - **Design & testing:** Figma, Git, Playwright, pytest
 
 ### Elsewhere
