@@ -1,4 +1,4 @@
-[![Arshiya Sheoran](assets/banner.svg)](https://edust.dev)
+# Arshiya Sheoran
 <sub>Product engineering · Full-stack development · AI/ML</sub>
 
 I’m a final-year student at IIT Madras. I enjoy building software that is useful, thoughtfully designed, and easy to use.
