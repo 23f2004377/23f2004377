@@ -1,9 +1,8 @@
 # Arshiya Sheoran
-**Building software for work that shouldn't be manual.**
 
-I’m a final-year student at IIT Madras, drawn to product engineering and the systems behind everyday workflows. I care about how an interface feels, how its APIs work, and how the data moves behind the scenes.
+Final-year student at IIT Madras, currently working as a **Data & Automation Intern at CODE, IIT Madras.**
 
-Currently working on data and automation at CODE, IIT Madras, alongside personal projects in web development and machine learning.
+I work on web applications, API integrations, and workflow automation, with an interest in product engineering, UI/UX, and applied machine learning.
 
 ### What I work with
 
