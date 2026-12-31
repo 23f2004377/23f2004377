@@ -1,7 +1,7 @@
 # Arshiya Sheoran
-<sub>Product engineering · Full-stack development · AI/ML</sub>
+**Building software for work that shouldn't be manual.**
 
-I’m a final-year student at IIT Madras. I enjoy building software that is useful, thoughtfully designed, and easy to use.
+I’m a final-year student at IIT Madras, drawn to product engineering and the systems behind everyday workflows. I care about how an interface feels, how its APIs work, and how the data moves behind the scenes.
 
 Currently working on data and automation at CODE, IIT Madras, alongside personal projects in web development and machine learning.
 
