@@ -1,7 +1,7 @@
-# Arshiya Sheoran
+[![Arshiya Sheoran](assets/banner.svg)](https://edust.dev)
 <sub>Product engineering · Full-stack development · AI/ML</sub>
 
-I’m a final-year Data Science student at IIT Madras. I enjoy building software that is useful, thoughtfully designed, and easy to use.
+I’m a final-year student at IIT Madras. I enjoy building software that is useful, thoughtfully designed, and easy to use.
 
 Currently working on data and automation at CODE, IIT Madras, alongside personal projects in web development and machine learning.
 
