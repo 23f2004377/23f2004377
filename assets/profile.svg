@@ -1,37 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-labelledby="title desc">
-<title id="title">Arshiya Sheoran</title>
-<desc id="desc">Product engineering and automation. Final-year IIT Madras student, Data and Automation Intern at CODE. Web applications, API integrations, and applied machine learning.</desc>
-<defs>
-  <style>
-    .sans {font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
-    .mono {font-family:SFMono-Regular,Menlo,Consolas,monospace}
-    @media (prefers-reduced-motion: reduce) {.motion {display:none}}
-  </style>
-  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f4f4f3"/></linearGradient>
-</defs>
-<rect x=".5" y=".5" width="899" height="229" rx="12" fill="url(#paper)" stroke="#d8d8d5"/>
-<rect x="30" y="27" width="25" height="25" rx="5" fill="#882c3e"/>
-<text class="sans" x="42.5" y="45" font-size="19" font-weight="700" text-anchor="middle" fill="#fff">a.</text>
-<text class="mono" x="65" y="43" font-size="12" letter-spacing=".6" fill="#6b6b68">IIT MADRAS / FINAL YEAR</text>
-<text class="sans" x="30" y="104" font-size="43" font-weight="700" letter-spacing="-1.6" fill="#232526">Arshiya Sheoran</text>
-<text class="sans" x="32" y="135" font-size="20" font-weight="500" fill="#882c3e">Product engineering &amp; automation</text>
-<text class="sans" x="32" y="164" font-size="15" font-weight="600" fill="#343537">CODE, IIT Madras</text>
-<text class="sans" x="32" y="185" font-size="13" fill="#686b6c">Data &amp; Automation Intern</text>
-<path d="M 463 27 V 202" stroke="#dbdbd8"/>
-<text class="mono" x="493" y="43" font-size="11" letter-spacing="1.8" fill="#686b6c">AREAS OF WORK</text>
-<g class="sans" fill="#232526" font-size="17" font-weight="600">
-  <text x="514" y="77">Web applications &amp; UI/UX</text>
-  <text x="514" y="127">API integrations &amp; automation</text>
-  <text x="514" y="177">Applied machine learning</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 218" width="900" height="218" role="img" aria-label="Arshiya Sheoran — Software systems and applied machine learning">
+<rect x=".5" y=".5" width="899" height="217" rx="12" fill="#dce2e8" stroke="#c9d2dc"/>
+
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="35" y="93" font-size="35" font-weight="400" letter-spacing="-1.15" fill="#232526">Arshiya Sheoran</text>
+<text x="36" y="123" font-size="16" fill="#51555a">Software systems &amp; applied ML</text>
+<text x="36" y="160" font-size="13" fill="#345d9d">edust.dev</text>
 </g>
-<g class="mono" font-size="11.5" fill="#747675">
-  <text x="514" y="95">React / Svelte / GSAP / TypeScript / Figma</text>
-  <text x="514" y="145">Python / FastAPI / PostgreSQL</text>
-  <text x="514" y="195">Image preprocessing / data processing / classification</text>
-</g>
-<path d="M 496 73 V 173" stroke="#d6c3c7" stroke-width="1.5"/>
-<g fill="#fff" stroke="#882c3e" stroke-width="1.6"><circle cx="496" cy="73" r="4.5"/><circle cx="496" cy="123" r="4.5"/><circle cx="496" cy="173" r="4.5"/></g>
-<circle class="motion" cx="496" cy="73" r="2.6" fill="#882c3e"><animate attributeName="cy" values="73;123;173;123;73" keyTimes="0;.25;.5;.75;1" dur="8s" repeatCount="indefinite"/></circle>
-<path d="M 30 210 H 870" stroke="#dededb"/>
-<path class="motion" d="M 30 210 H 106" stroke="#882c3e" stroke-width="2" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" values="0 0;764 0;0 0" dur="14s" repeatCount="indefinite" calcMode="linear"/></path>
+<path d="M380 34 V184" stroke="#c5cdd7"/>
+<path d="M398 53 V158" stroke="#b9c9dc" stroke-width="1.3"/>
+<g fill="#dce2e8" stroke="#345d9d" stroke-width="1.2"><circle cx="398" cy="53" r="3"/><circle cx="398" cy="105.5" r="3"/><circle cx="398" cy="158" r="3"/></g>
+<circle cx="398" cy="53" r="3.4" fill="#345d9d" class="moving"><animate attributeName="cy" values="53;105.5;158;105.5;53" keyTimes="0;.25;.5;.75;1" dur="7s" repeatCount="indefinite"/></circle>
+<style>@media(prefers-reduced-motion:reduce){.moving{display:none}}</style>
+<g font-family="Menlo,Consolas,monospace" fill="#345d9d" font-size="13"><text x="412" y="57">systems</text><text x="412" y="109">data</text><text x="412" y="162">ml</text></g>
+<g font-family="Arial,Helvetica,sans-serif" fill="#2a2d30" font-size="14.5"><text x="538" y="57">API integration · backend systems</text><text x="538" y="109">Data pipelines · automation</text><text x="538" y="162">Image preprocessing · classification</text></g>
+
+<g stroke="#c5cdd7"><path d="M412 83 H866"/><path d="M412 135 H866"/></g>
 </svg>
